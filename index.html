@@ -97,7 +97,7 @@
     <link rel="stylesheet" crossorigin href="css/style.css" />
   </head>
   <body
-    class="font-tajawal bg-gradient-to-br from-slate-100 via-slate-50 to-slate-100 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-slate-900 dark:text-white transition-colors duration-300"
+    class=" bg-gradient-to-br from-slate-100 via-slate-50 to-slate-100 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-slate-900 dark:text-white transition-colors duration-300"
   >
     <!-- Skip to Content Link for Accessibility -->
     <a
@@ -3064,7 +3064,7 @@
             aria-label="إغلاق لوحة التخصيص"
             type="button"
           >
-            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+            <i class="fa-solid fa-xmark" id="close-toggle" aria-hidden="true"></i>
           </button>
         </div>
 
@@ -3088,7 +3088,7 @@
                 data-font="alexandria"
                 role="radio"
                 aria-checked="false"
-                type="button"
+                type="button" id="alexandria"
               >
                 <span
                   class="font-alexandria block text-lg font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary transition-colors mb-1"
@@ -3108,7 +3108,7 @@
                 data-font="tajawal"
                 role="radio"
                 aria-checked="true"
-                type="button"
+                type="button" id="tajawal"
               >
                 <span
                   class="font-tajawal block text-lg font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary transition-colors mb-1"
@@ -3128,7 +3128,7 @@
                 data-font="cairo"
                 role="radio"
                 aria-checked="false"
-                type="button"
+                type="button" id="cairo"
               >
                 <span
                   class="font-cairo block text-lg font-bold text-slate-800 dark:text-slate-200 group-hover:text-primary transition-colors mb-1"

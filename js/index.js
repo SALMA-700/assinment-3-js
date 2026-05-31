@@ -8,33 +8,30 @@ let testmonial_card = Array.from(
 let indicators = document.querySelectorAll(".carousel-indicator");
 let testimonials_carousel = document.getElementById("testimonials-carousel");
 let settings_toggle = document.getElementById("settings-toggle");
+let close_toggle = document.getElementById("close-toggle");
 let settings_sidebar = document.getElementById("settings-sidebar");
 let scrollBtn = document.getElementById("scroll-to-top");
+let alexandria = document.getElementById("alexandria");
+let tajawal = document.getElementById("tajawal");
+let cairo = document.getElementById("cairo");
+
 // console.log(prevbtn, testmonial_card , nextbtn);
 var index = 0;
 function updateIndicators() {
   for (var i = 0; i < indicators.length; i++) {
     indicators[i].classList.remove("bg-accent");
-
     indicators[i].classList.add("bg-slate-400");
-
     indicators[i].classList.add("dark:bg-slate-600");
   }
-
   indicators[index].classList.remove("bg-slate-400");
-
   indicators[index].classList.remove("dark:bg-slate-600");
-
   indicators[index].classList.add("bg-accent");
 }
 updateIndicators();
 nextbtn.addEventListener("click", function () {
   var firstCard = testimonials_carousel.firstElementChild;
-
   testimonials_carousel.appendChild(firstCard);
-
   index++;
-
   if (index >= indicators.length) {
     index = 0;
   }
@@ -111,7 +108,6 @@ for (let i = 0; i < tabs.length; i++) {
     }
   });
 }
-
 settings_toggle.addEventListener("click", function () {
   settings_sidebar.classList.toggle("translate-x-full");
 
@@ -121,7 +117,10 @@ settings_toggle.addEventListener("click", function () {
     settings_toggle.style.transform = "translateY(-50%) translateX(-320px)";
   }
 });
-
+close_toggle.addEventListener("click", function () {
+  settings_sidebar.classList.add("translate-x-full");
+  settings_toggle.style.transform = "translateY(-50%) translateX(0)";
+});
 window.addEventListener("scroll", function () {
   if (window.scrollY > window.innerHeight) {
     scrollBtn.classList.remove("opacity-0", "invisible");
@@ -137,3 +136,24 @@ scrollBtn.addEventListener("click", function () {
     behavior: "smooth",
   });
 });
+
+alexandria.addEventListener("click", function () {
+  document.body.style.fontFamily = "'Alexandria', sans-serif";
+  document.body.classList.add("font-alexandria")
+  document.body.classList.remove("font-tajawal")
+  document.body.classList.add("font-cairo")
+
+
+});
+tajawal.addEventListener("click", function () {
+  document.body.style.fontFamily = "'Tajawal', sans-serif";
+  document.body.classList.add("font-tajawal")
+   document.body.classList.remove("font-alexandria")
+  document.body.classList.add("font-cairo")
+
+});
+cairo.addEventListener("click", function () {
+  document.body.style.fontFamily = "'Cairo', sans-serif";});
+   document.body.classList.remove("font-tajawal")
+  document.body.classList.add("font-alexandria")
+
